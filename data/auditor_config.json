@@ -1,0 +1,7 @@
+{
+  "modo_duplicados": "avisar",
+  "prohibidos_heredados": [
+    "QSM_DFT_Simulated_Results.log"
+  ],
+  "exigir_etiquetas_docs": false
+}
