@@ -1,4 +1,4 @@
-# Autor: Lázaro López Paz, El Prat de Llobregat, Barcelona, España, con asistencia de IA. ORCID 0000-0001-8601-1963. Licencia: Todos los derechos reservados. Confidencial (ver LICENSE).
+# Autor: Lázaro López Paz, El Prat de Llobregat, Barcelona, España, con asistencia de IA. ORCID 0000-0001-8601-1963. Licencia: MIT (ver LICENSE).
 import numpy as np
 import pytest
 import lubricacion as l

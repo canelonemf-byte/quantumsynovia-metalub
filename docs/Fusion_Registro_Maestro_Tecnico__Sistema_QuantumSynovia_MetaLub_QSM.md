@@ -255,7 +255,7 @@ sido validados mediante el marco científico computacional establecido en julio 
 
 Registro Maestro de Tecnología: QuantumSynovia MetaLub (QSM)
 
-CONFIDENCIAL – PROPIEDAD INTELECTUAL PROTEGIDA – REGISTRO TÉCNICO DE 
+DOCUMENTACIÓN BAJO CC BY 4.0 – REGISTRO TÉCNICO DE 
 CLASE III1. Identificación, Autoría y Propiedad IntelectualSe establece mediante el 
 presente Registro Maestro que  Lázaro López Paz  (El Prat de Llobregat, Barcelona, 
 España, Julio 2026) es el único autor, creador y pensador original de la tecnología  
@@ -263,9 +263,9 @@ QuantumSynovia MetaLub (QSM) . La totalidad de la arquitectura molecular, los mo
 de simulación cuántica y los protocolos de síntesis aquí descritos representan propiedad 
 intelectual exclusiva del autor mencionado.REGISTRO MAESTRO TÉCNICO (TMF):  Este 
 documento constituye la base técnica absoluta para la certificación de seguridad y eficacia 
-del sistema QSM. Cualquier uso, reproducción o referencia a estos datos sin el 
-consentimiento expreso y acreditación de Lázaro López Paz será sujeto a las acciones 
-legales pertinentes bajo el marco de la protección de propiedad industrial.| Metadatos del 
+del sistema QSM. Este documento se distribuye bajo la licencia Creative Commons 
+Atribución 4.0 Internacional (CC BY 4.0): puede compartirse y adaptarse citando a 
+Lázaro López Paz como autor.| Metadatos del 
 Proyecto | Detalle Técnico || ------ | ------ || Nombre del Sistema | QuantumSynovia MetaLub 
 || Siglas | QSM || Versión de Registro | 1.0 || Localización de Desarrollo | El Prat de 
 Llobregat, Barcelona, España || Fecha de Consolidación | Julio 2026 || Clasificación 

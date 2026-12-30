@@ -3,7 +3,7 @@
 Referencias (verificadas):
 Hamrock B.J., Dowson D. (1978) Elastohydrodynamic Lubrication of Elliptical Contacts for Materials of Low Elastic Modulus I—Fully Flooded Conjunction. J. Lubr. Technol. 100, 236. doi:10.1115/1.3453152
 
-Autor del código: Lázaro López Paz, El Prat de Llobregat, Barcelona, España, con asistencia de IA. ORCID 0000-0001-8601-1963. Licencia: Todos los derechos reservados. Confidencial (ver LICENSE).
+Autor del código: Lázaro López Paz, El Prat de Llobregat, Barcelona, España, con asistencia de IA. ORCID 0000-0001-8601-1963. Licencia: MIT (ver LICENSE).
 """
 import numpy as np
 from .pendientes import cargar, dato

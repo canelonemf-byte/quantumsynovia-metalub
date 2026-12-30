@@ -1,4 +1,4 @@
-# Autor: Lázaro López Paz, El Prat de Llobregat, Barcelona, España, con asistencia de IA. ORCID 0000-0001-8601-1963. Licencia: Todos los derechos reservados. Confidencial (ver LICENSE).
+# Autor: Lázaro López Paz, El Prat de Llobregat, Barcelona, España, con asistencia de IA. ORCID 0000-0001-8601-1963. Licencia: MIT (ver LICENSE).
 """pendientes: carga datos_pendientes.yaml y valida cada dato. Si falta uno, lanza DatoPendiente con un mensaje claro."""
 import os
 import yaml
